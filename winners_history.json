@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T13:55:18.735155+00:00",
+  "lastUpdated": "2026-12-04T19:56:31.559011+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-04 a 2026-12-03",
+  "period": "2021-12-05 a 2026-12-04",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -1015,11 +1015,11 @@
         }
       ],
       "totalContracts": 292,
-      "priceMedian": 226062.5,
-      "priceMedianFmt": "$226.062,50",
+      "priceMedian": 230890.885,
+      "priceMedianFmt": "$230.890,89",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $226.062,50 (mediana). Alvo: $203.456 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $230.890,89 (mediana). Alvo: $207.802 (90%)."
     }
   },
   "naicsIndex": {
