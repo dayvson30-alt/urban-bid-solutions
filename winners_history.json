@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T22:40:28.501738+00:00",
+  "lastUpdated": "2026-12-10T01:48:47.654966+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-09 a 2026-12-08",
+  "period": "2021-12-11 a 2026-12-10",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -389,61 +389,6 @@
           "avgValueFmt": "$747.137"
         },
         {
-          "name": "PRIDE INDUSTRIES",
-          "totalValue": 6250519.359999999,
-          "contractCount": 6,
-          "contracts": [
-            {
-              "description": "FY26 CCSFS GROUNDS CLIN 1012 IDIQ ITEMS (01 AUG 2026 - 30 APRIL 2027)",
-              "amount": 107146.65,
-              "amountFmt": "$107.146,65",
-              "startDate": "2026-08-01",
-              "endDate": "2027-04-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0305_9700_FA252125D0004_9700"
-            },
-            {
-              "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MX AT CCSFS,FL AND FLORIDA ANNEXES. P",
-              "amount": 1257412.24,
-              "amountFmt": "$1.257.412,24",
-              "startDate": "2026-05-01",
-              "endDate": "2027-04-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0146_9700_FA252125D0004_9700"
-            },
-            {
-              "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MX AT CCSFS,FL AND FLORIDA ANNEXES. P",
-              "amount": 1822419.94,
-              "amountFmt": "$1.822.419,94",
-              "startDate": "2025-06-01",
-              "endDate": "2026-04-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0210_9700_FA252125D0004_9700"
-            },
-            {
-              "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MAINTENANCE AT CCSFS, FL AND FLORIDA ",
-              "amount": 158554.78,
-              "amountFmt": "$158.554,78",
-              "startDate": "2025-05-06",
-              "endDate": "2025-05-31",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0193_9700_FA252125D0004_9700"
-            },
-            {
-              "description": "PROVIDE NON-PERSONAL SERVICES, TO INCLUDE ALL PERSONNEL, EQUIPMENT, TOOLS, SUPERVISION, AND OTHER ITEMS AND SERVICES NEC",
-              "amount": 991369.15,
-              "amountFmt": "$991.369,15",
-              "startDate": "2024-10-01",
-              "endDate": "2025-04-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0022_9700_FA252120D0001_9700"
-            }
-          ],
-          "avgValue": 1041753.2266666666,
-          "totalFmt": "$6.250.519,36",
-          "avgValueFmt": "$1.041.753"
-        },
-        {
           "name": "ALLSERV INC",
           "totalValue": 6235851.86,
           "contractCount": 41,
@@ -719,6 +664,61 @@
           "avgValueFmt": "$282.228"
         },
         {
+          "name": "PRIDE INDUSTRIES",
+          "totalValue": 4336902.76,
+          "contractCount": 5,
+          "contracts": [
+            {
+              "description": "FY26 CCSFS GROUNDS CLIN 1012 IDIQ ITEMS (01 AUG 2026 - 30 APRIL 2027)",
+              "amount": 107146.65,
+              "amountFmt": "$107.146,65",
+              "startDate": "2026-08-01",
+              "endDate": "2027-04-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0305_9700_FA252125D0004_9700"
+            },
+            {
+              "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MX AT CCSFS,FL AND FLORIDA ANNEXES. P",
+              "amount": 1257412.24,
+              "amountFmt": "$1.257.412,24",
+              "startDate": "2026-05-01",
+              "endDate": "2027-04-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0146_9700_FA252125D0004_9700"
+            },
+            {
+              "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MX AT CCSFS,FL AND FLORIDA ANNEXES. P",
+              "amount": 1822419.94,
+              "amountFmt": "$1.822.419,94",
+              "startDate": "2025-06-01",
+              "endDate": "2026-04-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0210_9700_FA252125D0004_9700"
+            },
+            {
+              "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MAINTENANCE AT CCSFS, FL AND FLORIDA ",
+              "amount": 158554.78,
+              "amountFmt": "$158.554,78",
+              "startDate": "2025-05-06",
+              "endDate": "2025-05-31",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0193_9700_FA252125D0004_9700"
+            },
+            {
+              "description": "PROVIDE NON-PERSONAL SERVICES, TO INCLUDE ALL PERSONNEL, EQUIPMENT, TOOLS, SUPERVISION, AND OTHER ITEMS AND SERVICES NEC",
+              "amount": 991369.15,
+              "amountFmt": "$991.369,15",
+              "startDate": "2024-10-01",
+              "endDate": "2025-04-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0022_9700_FA252120D0001_9700"
+            }
+          ],
+          "avgValue": 867380.5519999999,
+          "totalFmt": "$4.336.902,76",
+          "avgValueFmt": "$867.381"
+        },
+        {
           "name": "DEL SUR SERVICES, INC.",
           "totalValue": 4253691.2,
           "contractCount": 3,
@@ -757,11 +757,11 @@
         }
       ],
       "totalContracts": 290,
-      "priceMedian": 35491.0,
-      "priceMedianFmt": "$35.491,00",
+      "priceMedian": 35132.5,
+      "priceMedianFmt": "$35.132,50",
       "priceMinFmt": "$50,00",
       "priceMaxFmt": "$4.979.217,58",
-      "winStrategy": "Para competir: fique abaixo de $35.491,00 (mediana). Alvo: $31.942 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $35.132,50 (mediana). Alvo: $31.619 (90%)."
     },
     "construction": {
       "codes": [
