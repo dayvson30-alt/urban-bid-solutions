@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-10T01:48:47.654966+00:00",
+  "lastUpdated": "2026-12-11T04:49:45.381794+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-11 a 2026-12-10",
+  "period": "2021-12-12 a 2026-12-11",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -554,6 +554,61 @@
           "avgValueFmt": "$463.356"
         },
         {
+          "name": "NATIVE CONTRACTORS, INC.",
+          "totalValue": 4815369.6,
+          "contractCount": 18,
+          "contracts": [
+            {
+              "description": "CAPE CANAVERAL NATIONAL CEMETERY DRAINAGE DITCH CLEARING",
+              "amount": 17500.0,
+              "amountFmt": "$17.500,00",
+              "startDate": "2026-12-08",
+              "endDate": "2027-03-07",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627P0023_3600_-NONE-_-NONE-"
+            },
+            {
+              "description": "CAPE CANAVERAL NATIONAL CEMETERY GROUND MAINTENANCE SERVICES 3 MONTHS CONTRACT",
+              "amount": 355050.0,
+              "amountFmt": "$355.050,00",
+              "startDate": "2026-10-01",
+              "endDate": "2026-12-31",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627P0001_3600_-NONE-_-NONE-"
+            },
+            {
+              "description": "GROUNDS MAINTENANCE CONTRACT FOR SOUTH FLORIDA NATIONAL CEMETERY OY2 ADD FUNDS TO CLINS",
+              "amount": 253261.0,
+              "amountFmt": "$253.261,00",
+              "startDate": "2026-10-01",
+              "endDate": "2027-09-22",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627N50026_3600_36C78624D50491_3600"
+            },
+            {
+              "description": "GROUNDS MAINTENANCE CONTRACT FOR SOUTH FLORIDA NATIONAL CEMETERY FUND OPTION YEAR 2 CLINS.",
+              "amount": 1190848.8,
+              "amountFmt": "$1.190.848,80",
+              "startDate": "2026-09-23",
+              "endDate": "2027-09-22",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50833_3600_36C78624D50491_3600"
+            },
+            {
+              "description": "GROUNDS MAINTENANCE CONTRACT FOR SOUTH FLORIDA NATIONAL CEMETERY ADD FUNDS TO CLINS 10012 & 10014.",
+              "amount": 5312.0,
+              "amountFmt": "$5.312,00",
+              "startDate": "2026-08-12",
+              "endDate": "2026-09-22",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50889_3600_36C78624D50491_3600"
+            }
+          ],
+          "avgValue": 267520.5333333333,
+          "totalFmt": "$4.815.369,60",
+          "avgValueFmt": "$267.521"
+        },
+        {
           "name": "S. C. JONES SERVICES, INC.",
           "totalValue": 4801971.3,
           "contractCount": 29,
@@ -607,61 +662,6 @@
           "avgValue": 165585.21724137932,
           "totalFmt": "$4.801.971,30",
           "avgValueFmt": "$165.585"
-        },
-        {
-          "name": "NATIVE CONTRACTORS, INC.",
-          "totalValue": 4797869.6,
-          "contractCount": 17,
-          "contracts": [
-            {
-              "description": "CAPE CANAVERAL NATIONAL CEMETERY GROUND MAINTENANCE SERVICES 3 MONTHS CONTRACT",
-              "amount": 355050.0,
-              "amountFmt": "$355.050,00",
-              "startDate": "2026-10-01",
-              "endDate": "2026-12-31",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627P0001_3600_-NONE-_-NONE-"
-            },
-            {
-              "description": "GROUNDS MAINTENANCE CONTRACT FOR SOUTH FLORIDA NATIONAL CEMETERY OY2 ADD FUNDS TO CLINS",
-              "amount": 253261.0,
-              "amountFmt": "$253.261,00",
-              "startDate": "2026-10-01",
-              "endDate": "2027-09-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627N50026_3600_36C78624D50491_3600"
-            },
-            {
-              "description": "GROUNDS MAINTENANCE CONTRACT FOR SOUTH FLORIDA NATIONAL CEMETERY FUND OPTION YEAR 2 CLINS.",
-              "amount": 1190848.8,
-              "amountFmt": "$1.190.848,80",
-              "startDate": "2026-09-23",
-              "endDate": "2027-09-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50833_3600_36C78624D50491_3600"
-            },
-            {
-              "description": "GROUNDS MAINTENANCE CONTRACT FOR SOUTH FLORIDA NATIONAL CEMETERY ADD FUNDS TO CLINS 10012 & 10014.",
-              "amount": 5312.0,
-              "amountFmt": "$5.312,00",
-              "startDate": "2026-08-12",
-              "endDate": "2026-09-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50889_3600_36C78624D50491_3600"
-            },
-            {
-              "description": "SOUTH FLORIDA NATIONAL CEMETERY GROUNDS MAINTENANCE SERVICES ADD FUNDS TO CLINS.",
-              "amount": 99038.0,
-              "amountFmt": "$99.038,00",
-              "startDate": "2026-01-28",
-              "endDate": "2026-09-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50255_3600_36C78624D50491_3600"
-            }
-          ],
-          "avgValue": 282227.62352941174,
-          "totalFmt": "$4.797.869,60",
-          "avgValueFmt": "$282.228"
         },
         {
           "name": "PRIDE INDUSTRIES",
@@ -875,7 +875,7 @@
               "amount": 12974316.0,
               "amountFmt": "$12.974.316,00",
               "startDate": "2026-10-15",
-              "endDate": "2028-10-14",
+              "endDate": "2028-11-22",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C24827C0001_3600_-NONE-_-NONE-"
             },
