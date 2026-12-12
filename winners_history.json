@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-11T04:49:45.381794+00:00",
+  "lastUpdated": "2026-12-12T04:36:57.929066+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-12 a 2026-12-11",
+  "period": "2021-12-13 a 2026-12-12",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -959,67 +959,67 @@
           "avgValueFmt": "$6.671.591"
         },
         {
-          "name": "ALEUT CONSTRUCTION LLC",
-          "totalValue": 18380257.0,
-          "contractCount": 18,
+          "name": "HAMMER LGC INC",
+          "totalValue": 20180529.790000003,
+          "contractCount": 9,
           "contracts": [
             {
-              "description": "SMALL TASK ORDER CONSTRUCTION CONTRACT (STOCC) II  - FACILITY MODS TO BUILDINGS DBEH77610 AND DBEH77611, FUEL STORAGE AR",
-              "amount": 895363.0,
-              "amountFmt": "$895.363,00",
-              "startDate": "2026-10-24",
-              "endDate": "2027-08-07",
+              "description": "BAS REPAIRS CHAS BENNETT CPFB JACKSONVILLE FL",
+              "amount": 2579783.39,
+              "amountFmt": "$2.579.783,39",
+              "startDate": "2027-01-01",
+              "endDate": "2027-06-30",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_80KSC026F0025_8000_80KSC026D0010_8000"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5527F0078_4740_47PE1921D0017_4740"
             },
             {
-              "description": "SMALL TASK ORDER CONSTRUCTION CONTRACT II (STOCC II) - ROLL-UP DOOR REPLACEMENT, MULTIPLE LOCATIONS",
-              "amount": 140283.0,
-              "amountFmt": "$140.283,00",
-              "startDate": "2026-10-16",
-              "endDate": "2027-02-16",
+              "description": "VICTAULIC COUPLING AND ISOLATION VALVES REPLACEMENT PROJECT FBI LAW ENFORCEMENT CENTER MIRAMAR FL",
+              "amount": 3455786.4,
+              "amountFmt": "$3.455.786,40",
+              "startDate": "2026-12-30",
+              "endDate": "2027-10-26",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_80KSC026F0022_8000_80KSC026D0010_8000"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5527F0070_4740_47PE1921D0017_4740"
             },
             {
-              "description": "L6-0297 REPLACE FCUS (FUEL CONTROL UNITS) MPSF (MULTI-PURPOSE SUPPORT FACILITY) AT KENNEDY SPACE CENTER, FL.",
-              "amount": 280212.0,
-              "amountFmt": "$280.212,00",
-              "startDate": "2026-10-14",
-              "endDate": "2027-03-18",
+              "description": "REPLACE WINDOW PANES AT WILKIE D FERGUSON FEDERAL BUILDING, MIAMI, FL",
+              "amount": 1087696.14,
+              "amountFmt": "$1.087.696,14",
+              "startDate": "2026-10-20",
+              "endDate": "2027-05-08",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_80KSC026F0018_8000_80KSC026D0010_8000"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5527F0011_4740_47PE1921D0005_4740"
             },
             {
-              "description": "SMALL TASK ORDER CONSTRUCTION CONTRACT II - REPLACE CONTAMINATED FIBERGLASS LINED DUCTWORK IN BUILDING K6-0495",
-              "amount": 205500.0,
-              "amountFmt": "$205.500,00",
-              "startDate": "2026-10-11",
-              "endDate": "2027-03-01",
+              "description": "TO REPLACE THE SWITCHGEAR AT C. CLYDE ATKINS US COURTHOUSE IN MIAMI FL.-FL0078AD",
+              "amount": 1249050.06,
+              "amountFmt": "$1.249.050,06",
+              "startDate": "2026-09-25",
+              "endDate": "2027-04-17",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_80KSC026F0017_8000_80KSC026D0010_8000"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5526F0814_4740_47PE1921D0005_4740"
             },
             {
-              "description": "(PCN) 100486 K6-0947B - COOLING TOWER FAN #1 #2 AND #4 GEARBOX REPLACEMENT AND FAN BLADES REFURBISHMENT EWR231010 AT KEN",
-              "amount": 678175.0,
-              "amountFmt": "$678.175,00",
-              "startDate": "2026-10-08",
-              "endDate": "2027-07-30",
+              "description": "WATERLEAK BUILDOUT BRYAN SIMPSON UNITED STATES CTHS  JACKSONVILLE, FL 32202",
+              "amount": 589316.81,
+              "amountFmt": "$589.316,81",
+              "startDate": "2026-09-15",
+              "endDate": "2027-03-23",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_80KSC026F0014_8000_80KSC026D0010_8000"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5526F0684_4740_47PE1921D0017_4740"
             }
           ],
-          "avgValue": 1021125.3888888889,
-          "totalFmt": "$18.380.257,00",
-          "avgValueFmt": "$1.021.125"
+          "avgValue": 2242281.087777778,
+          "totalFmt": "$20.180.529,79",
+          "avgValueFmt": "$2.242.281"
         }
       ],
       "totalContracts": 292,
-      "priceMedian": 230890.885,
-      "priceMedianFmt": "$230.890,89",
+      "priceMedian": 237274.07,
+      "priceMedianFmt": "$237.274,07",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $230.890,89 (mediana). Alvo: $207.802 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $237.274,07 (mediana). Alvo: $213.547 (90%)."
     }
   },
   "naicsIndex": {
