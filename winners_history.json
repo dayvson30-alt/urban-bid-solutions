@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-13T03:22:41.533475+00:00",
+  "lastUpdated": "2026-12-14T02:42:27.154296+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-14 a 2026-12-13",
+  "period": "2021-12-15 a 2026-12-14",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -960,7 +960,7 @@
         },
         {
           "name": "HAMMER LGC INC",
-          "totalValue": 20180529.790000003,
+          "totalValue": 20268850.37,
           "contractCount": 9,
           "contracts": [
             {
@@ -1009,17 +1009,17 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5526F0684_4740_47PE1921D0017_4740"
             }
           ],
-          "avgValue": 2242281.087777778,
-          "totalFmt": "$20.180.529,79",
-          "avgValueFmt": "$2.242.281"
+          "avgValue": 2252094.4855555557,
+          "totalFmt": "$20.268.850,37",
+          "avgValueFmt": "$2.252.094"
         }
       ],
       "totalContracts": 292,
-      "priceMedian": 237274.07,
-      "priceMedianFmt": "$237.274,07",
+      "priceMedian": 240001.14500000002,
+      "priceMedianFmt": "$240.001,15",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $237.274,07 (mediana). Alvo: $213.547 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $240.001,15 (mediana). Alvo: $216.001 (90%)."
     }
   },
   "naicsIndex": {
