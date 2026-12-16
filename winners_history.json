@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-15T08:58:37.131844+00:00",
+  "lastUpdated": "2026-12-16T05:16:42.524186+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-16 a 2026-12-15",
+  "period": "2021-12-17 a 2026-12-16",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -390,9 +390,18 @@
         },
         {
           "name": "ALLSERV INC",
-          "totalValue": 6235851.86,
-          "contractCount": 41,
+          "totalValue": 6221430.86,
+          "contractCount": 42,
           "contracts": [
+            {
+              "description": "SED-928 - FUND CLIN | GROUNDS MAINTENANCE SERVICES | JACKSONVILLE NATIONAL CEMETERY",
+              "amount": 3375.0,
+              "amountFmt": "$3.375,00",
+              "startDate": "2026-12-10",
+              "endDate": "2027-08-31",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627N0135_3600_36C78624D50459_3600"
+            },
             {
               "description": "SED-928 - FUND OY2 CLINS - GMS - JACKSONVILLE NC",
               "amount": 143735.5,
@@ -428,20 +437,11 @@
               "endDate": "2026-09-30",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N0426_3600_36C78621D0071_3600"
-            },
-            {
-              "description": "BLANKET TASK ORDER FOR EMERGENT GROUNDS MAINTENANCE SERVICES AT NAVAL AIR STATION (NAS) PENSACOLA, FL AND SURROUNDING AR",
-              "amount": 53300.0,
-              "amountFmt": "$53.300,00",
-              "startDate": "2026-07-26",
-              "endDate": "2027-01-01",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0418_9700_N6945026D0012_9700"
             }
           ],
-          "avgValue": 152093.94780487806,
-          "totalFmt": "$6.235.851,86",
-          "avgValueFmt": "$152.094"
+          "avgValue": 148129.3061904762,
+          "totalFmt": "$6.221.430,86",
+          "avgValueFmt": "$148.129"
         },
         {
           "name": "YELLOWSTONE ENTERPRISES LLC",
@@ -609,61 +609,6 @@
           "avgValueFmt": "$267.521"
         },
         {
-          "name": "S. C. JONES SERVICES, INC.",
-          "totalValue": 4801971.3,
-          "contractCount": 29,
-          "contracts": [
-            {
-              "description": "PKA-GROUNDS MAINTENANCE JOGGING TRACK-6 CES",
-              "amount": 12750.0,
-              "amountFmt": "$12.750,00",
-              "startDate": "2026-07-23",
-              "endDate": "2026-08-24",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0104_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA - VEG REMOVAL GOLF COURSE DITCH CLEAN UP - 6 CES",
-              "amount": 13700.0,
-              "amountFmt": "$13.700,00",
-              "startDate": "2026-05-14",
-              "endDate": "2026-05-14",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0061_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
-              "amount": 36999.83,
-              "amountFmt": "$36.999,83",
-              "startDate": "2026-03-12",
-              "endDate": "2026-09-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0043_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
-              "amount": 118865.0,
-              "amountFmt": "$118.865,00",
-              "startDate": "2026-02-26",
-              "endDate": "2026-12-31",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0035_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
-              "amount": 42897.5,
-              "amountFmt": "$42.897,50",
-              "startDate": "2025-12-30",
-              "endDate": "2026-01-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0019_9700_FA481425D0001_9700"
-            }
-          ],
-          "avgValue": 165585.21724137932,
-          "totalFmt": "$4.801.971,30",
-          "avgValueFmt": "$165.585"
-        },
-        {
           "name": "PRIDE INDUSTRIES",
           "totalValue": 4336902.76,
           "contractCount": 5,
@@ -754,14 +699,69 @@
           "avgValue": 1417897.0666666667,
           "totalFmt": "$4.253.691,20",
           "avgValueFmt": "$1.417.897"
+        },
+        {
+          "name": "S. C. JONES SERVICES, INC.",
+          "totalValue": 3647973.42,
+          "contractCount": 28,
+          "contracts": [
+            {
+              "description": "PKA-GROUNDS MAINTENANCE JOGGING TRACK-6 CES",
+              "amount": 12750.0,
+              "amountFmt": "$12.750,00",
+              "startDate": "2026-07-23",
+              "endDate": "2026-08-24",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0104_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA - VEG REMOVAL GOLF COURSE DITCH CLEAN UP - 6 CES",
+              "amount": 13700.0,
+              "amountFmt": "$13.700,00",
+              "startDate": "2026-05-14",
+              "endDate": "2026-05-14",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0061_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
+              "amount": 36999.83,
+              "amountFmt": "$36.999,83",
+              "startDate": "2026-03-12",
+              "endDate": "2026-09-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0043_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
+              "amount": 118865.0,
+              "amountFmt": "$118.865,00",
+              "startDate": "2026-02-26",
+              "endDate": "2026-12-31",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0035_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
+              "amount": 42897.5,
+              "amountFmt": "$42.897,50",
+              "startDate": "2025-12-30",
+              "endDate": "2026-01-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0019_9700_FA481425D0001_9700"
+            }
+          ],
+          "avgValue": 130284.765,
+          "totalFmt": "$3.647.973,42",
+          "avgValueFmt": "$130.285"
         }
       ],
       "totalContracts": 290,
-      "priceMedian": 35132.5,
-      "priceMedianFmt": "$35.132,50",
+      "priceMedian": 34812.94,
+      "priceMedianFmt": "$34.812,94",
       "priceMinFmt": "$50,00",
       "priceMaxFmt": "$4.979.217,58",
-      "winStrategy": "Para competir: fique abaixo de $35.132,50 (mediana). Alvo: $31.619 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $34.812,94 (mediana). Alvo: $31.332 (90%)."
     },
     "construction": {
       "codes": [
@@ -855,6 +855,25 @@
           "avgValue": 60000000.0,
           "totalFmt": "$60.000.000,00",
           "avgValueFmt": "$60.000.000"
+        },
+        {
+          "name": "THE HASKELL COMPANY",
+          "totalValue": 40000000.0,
+          "contractCount": 1,
+          "contracts": [
+            {
+              "description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
+              "amount": 40000000.0,
+              "amountFmt": "$40.000.000,00",
+              "startDate": "2026-12-14",
+              "endDate": "2029-03-22",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008"
+            }
+          ],
+          "avgValue": 40000000.0,
+          "totalFmt": "$40.000.000,00",
+          "avgValueFmt": "$40.000.000"
         },
         {
           "name": "BLUE CORD DESIGN AND CONSTRUCTION, LLC",
@@ -957,69 +976,14 @@
           "avgValue": 6671591.0,
           "totalFmt": "$26.686.364,00",
           "avgValueFmt": "$6.671.591"
-        },
-        {
-          "name": "HAMMER LGC INC",
-          "totalValue": 20268850.37,
-          "contractCount": 9,
-          "contracts": [
-            {
-              "description": "BAS REPAIRS CHAS BENNETT CPFB JACKSONVILLE FL",
-              "amount": 2579783.39,
-              "amountFmt": "$2.579.783,39",
-              "startDate": "2027-01-01",
-              "endDate": "2027-06-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5527F0078_4740_47PE1921D0017_4740"
-            },
-            {
-              "description": "VICTAULIC COUPLING AND ISOLATION VALVES REPLACEMENT PROJECT FBI LAW ENFORCEMENT CENTER MIRAMAR FL",
-              "amount": 3455786.4,
-              "amountFmt": "$3.455.786,40",
-              "startDate": "2026-12-30",
-              "endDate": "2027-10-26",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5527F0070_4740_47PE1921D0017_4740"
-            },
-            {
-              "description": "REPLACE WINDOW PANES AT WILKIE D FERGUSON FEDERAL BUILDING, MIAMI, FL",
-              "amount": 1087696.14,
-              "amountFmt": "$1.087.696,14",
-              "startDate": "2026-10-20",
-              "endDate": "2027-05-08",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5527F0011_4740_47PE1921D0005_4740"
-            },
-            {
-              "description": "TO REPLACE THE SWITCHGEAR AT C. CLYDE ATKINS US COURTHOUSE IN MIAMI FL.-FL0078AD",
-              "amount": 1249050.06,
-              "amountFmt": "$1.249.050,06",
-              "startDate": "2026-09-25",
-              "endDate": "2027-04-17",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5526F0814_4740_47PE1921D0005_4740"
-            },
-            {
-              "description": "WATERLEAK BUILDOUT BRYAN SIMPSON UNITED STATES CTHS  JACKSONVILLE, FL 32202",
-              "amount": 589316.81,
-              "amountFmt": "$589.316,81",
-              "startDate": "2026-09-15",
-              "endDate": "2027-03-23",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5526F0684_4740_47PE1921D0017_4740"
-            }
-          ],
-          "avgValue": 2252094.4855555557,
-          "totalFmt": "$20.268.850,37",
-          "avgValueFmt": "$2.252.094"
         }
       ],
       "totalContracts": 292,
-      "priceMedian": 240001.14500000002,
-      "priceMedianFmt": "$240.001,15",
+      "priceMedian": 243242.96000000002,
+      "priceMedianFmt": "$243.242,96",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $240.001,15 (mediana). Alvo: $216.001 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $243.242,96 (mediana). Alvo: $218.919 (90%)."
     }
   },
   "naicsIndex": {
