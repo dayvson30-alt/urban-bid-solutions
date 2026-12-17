@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T20:27:06.314766+00:00",
+  "lastUpdated": "2026-12-17T17:21:41.386837+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-17 a 2026-12-16",
+  "period": "2021-12-18 a 2026-12-17",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -320,11 +320,11 @@
         }
       ],
       "totalContracts": 294,
-      "priceMedian": 52626.0,
-      "priceMedianFmt": "$52.626,00",
+      "priceMedian": 52326.195,
+      "priceMedianFmt": "$52.326,19",
       "priceMinFmt": "$907,00",
       "priceMaxFmt": "$22.771.169,52",
-      "winStrategy": "Para competir: fique abaixo de $52.626,00 (mediana). Alvo: $47.363 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $52.326,19 (mediana). Alvo: $47.094 (90%)."
     },
     "landscaping": {
       "codes": [
@@ -335,8 +335,8 @@
       "topVendors": [
         {
           "name": "CW RESOURCES, INC.",
-          "totalValue": 7471371.38,
-          "contractCount": 10,
+          "totalValue": 6872578.74,
+          "contractCount": 9,
           "contracts": [
             {
               "description": "FY 26 HURRICANE COCONUT AND PALM TREE TRIMMING",
@@ -384,9 +384,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945025F1114_9700_N6945024D0012_9700"
             }
           ],
-          "avgValue": 747137.138,
-          "totalFmt": "$7.471.371,38",
-          "avgValueFmt": "$747.137"
+          "avgValue": 763619.86,
+          "totalFmt": "$6.872.578,74",
+          "avgValueFmt": "$763.620"
         },
         {
           "name": "ALLSERV INC",
@@ -702,9 +702,18 @@
         },
         {
           "name": "S. C. JONES SERVICES, INC.",
-          "totalValue": 3647973.42,
-          "contractCount": 28,
+          "totalValue": 3822133.67,
+          "contractCount": 29,
           "contracts": [
+            {
+              "description": "PKA-GROUNDS MAINTENANCE-MULTIPLE BUILDINGS-6 CES",
+              "amount": 174160.25,
+              "amountFmt": "$174.160,25",
+              "startDate": "2026-09-17",
+              "endDate": "2027-03-16",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0150_9700_FA481425D0001_9700"
+            },
             {
               "description": "PKA-GROUNDS MAINTENANCE JOGGING TRACK-6 CES",
               "amount": 12750.0,
@@ -740,20 +749,11 @@
               "endDate": "2026-12-31",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0035_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
-              "amount": 42897.5,
-              "amountFmt": "$42.897,50",
-              "startDate": "2025-12-30",
-              "endDate": "2026-01-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0019_9700_FA481425D0001_9700"
             }
           ],
-          "avgValue": 130284.765,
-          "totalFmt": "$3.647.973,42",
-          "avgValueFmt": "$130.285"
+          "avgValue": 131797.71275862068,
+          "totalFmt": "$3.822.133,67",
+          "avgValueFmt": "$131.798"
         }
       ],
       "totalContracts": 290,
@@ -979,11 +979,11 @@
         }
       ],
       "totalContracts": 292,
-      "priceMedian": 243242.96000000002,
-      "priceMedianFmt": "$243.242,96",
+      "priceMedian": 266272.28,
+      "priceMedianFmt": "$266.272,28",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $243.242,96 (mediana). Alvo: $218.919 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $266.272,28 (mediana). Alvo: $239.645 (90%)."
     }
   },
   "naicsIndex": {
