@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T17:21:41.386837+00:00",
+  "lastUpdated": "2026-12-19T16:05:43.201195+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-18 a 2026-12-17",
+  "period": "2021-12-20 a 2026-12-19",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -15,7 +15,7 @@
       "topVendors": [
         {
           "name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
-          "totalValue": 41852597.14,
+          "totalValue": 42346024.75,
           "contractCount": 44,
           "contracts": [
             {
@@ -47,10 +47,10 @@
             },
             {
               "description": "INCREMENTALLY FUND SERVICES THROUGH 30 SEPTEMBER 2026 FOR ORLANDO/TAMPA CUSTODIAL SERVICES",
-              "amount": 697107.17,
-              "amountFmt": "$697.107,17",
+              "amount": 809670.53,
+              "amountFmt": "$809.670,53",
               "startDate": "2026-08-12",
-              "endDate": "2027-04-29",
+              "endDate": "2027-04-30",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0456_9700_N6945025D0034_9700"
             },
@@ -64,9 +64,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0434_9700_N6945026D0017_9700"
             }
           ],
-          "avgValue": 951195.3895454545,
-          "totalFmt": "$41.852.597,14",
-          "avgValueFmt": "$951.195"
+          "avgValue": 962409.6534090909,
+          "totalFmt": "$42.346.024,75",
+          "avgValueFmt": "$962.410"
         },
         {
           "name": "HAMHED LLC",
@@ -249,7 +249,7 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_47PE5526F0816_4740_47PE0722D0004_4740"
             },
             {
-              "description": "PURPOSE - POWER WASH THE BUILDING FACADE  LOCATION - WILKIE D. FERGUSON JR., U.S. COURTHOUSE, 400 N. MIAMI AVE., MIAMI, ",
+              "description": "PURPOSE - POWER WASH THE BUILDING FACADE LOCATION - WILKIE D. FERGUSON JR., U.S. COURTHOUSE, 400 N. MIAMI AVE., MIAMI, F",
               "amount": 24950.0,
               "amountFmt": "$24.950,00",
               "startDate": "2026-09-30",
@@ -319,12 +319,12 @@
           "avgValueFmt": "$4.964.393"
         }
       ],
-      "totalContracts": 294,
-      "priceMedian": 52326.195,
-      "priceMedianFmt": "$52.326,19",
+      "totalContracts": 293,
+      "priceMedian": 50985.0,
+      "priceMedianFmt": "$50.985,00",
       "priceMinFmt": "$907,00",
       "priceMaxFmt": "$22.771.169,52",
-      "winStrategy": "Para competir: fique abaixo de $52.326,19 (mediana). Alvo: $47.094 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $50.985,00 (mediana). Alvo: $45.886 (90%)."
     },
     "landscaping": {
       "codes": [
@@ -335,7 +335,7 @@
       "topVendors": [
         {
           "name": "CW RESOURCES, INC.",
-          "totalValue": 6872578.74,
+          "totalValue": 8130369.0,
           "contractCount": 9,
           "contracts": [
             {
@@ -358,8 +358,8 @@
             },
             {
               "description": "GROUNDS MAINTENANCE FUND OY 2",
-              "amount": 1323493.62,
-              "amountFmt": "$1.323.493,62",
+              "amount": 2581283.88,
+              "amountFmt": "$2.581.283,88",
               "startDate": "2026-04-01",
               "endDate": "2027-03-31",
               "agency": "",
@@ -384,14 +384,14 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945025F1114_9700_N6945024D0012_9700"
             }
           ],
-          "avgValue": 763619.86,
-          "totalFmt": "$6.872.578,74",
-          "avgValueFmt": "$763.620"
+          "avgValue": 903374.3333333334,
+          "totalFmt": "$8.130.369,00",
+          "avgValueFmt": "$903.374"
         },
         {
           "name": "ALLSERV INC",
-          "totalValue": 6221430.86,
-          "contractCount": 42,
+          "totalValue": 6215153.86,
+          "contractCount": 41,
           "contracts": [
             {
               "description": "SED-928 - FUND CLIN | GROUNDS MAINTENANCE SERVICES | JACKSONVILLE NATIONAL CEMETERY",
@@ -439,68 +439,13 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N0426_3600_36C78621D0071_3600"
             }
           ],
-          "avgValue": 148129.3061904762,
-          "totalFmt": "$6.221.430,86",
-          "avgValueFmt": "$148.129"
-        },
-        {
-          "name": "YELLOWSTONE ENTERPRISES LLC",
-          "totalValue": 5139735.920000001,
-          "contractCount": 42,
-          "contracts": [
-            {
-              "description": "TALLAHASSEE NC GMS - ADD FUNDS TO OPTION YEAR 3 CLINS",
-              "amount": 33720.0,
-              "amountFmt": "$33.720,00",
-              "startDate": "2026-11-30",
-              "endDate": "2027-04-08",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627N0088_3600_36C78623D50195_3600"
-            },
-            {
-              "description": "EXERCISE OPTION YEAR 4 - GROUNDS MAINTENANCE SERVICES CONTRACT - SARASOTA NATIONAL CEMETERY",
-              "amount": 563246.18,
-              "amountFmt": "$563.246,18",
-              "startDate": "2026-09-27",
-              "endDate": "2027-09-26",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50881_3600_36C78622D50245_3600"
-            },
-            {
-              "description": "ADD ADDITIONAL QUANTITY TO CLIN 3007 UNDER CONTRACT NO.: 36C78622D50245 FOR GROUNDS MAINTENANCE AT SARASOTA NATIONAL CEM",
-              "amount": 24250.0,
-              "amountFmt": "$24.250,00",
-              "startDate": "2026-09-21",
-              "endDate": "2026-09-26",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50977_3600_36C78622D50245_3600"
-            },
-            {
-              "description": "TALLAHASSEE NC GMS ADD FUNDS TO CLINS 30015 & 30016.",
-              "amount": 1328.0,
-              "amountFmt": "$1.328,00",
-              "startDate": "2026-08-24",
-              "endDate": "2026-09-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50834_3600_36C78623D50195_3600"
-            },
-            {
-              "description": "TALLAHASSEE NC GMS ADD FUNDS TO CLINS 30015 AND 30035",
-              "amount": 8628.0,
-              "amountFmt": "$8.628,00",
-              "startDate": "2026-08-12",
-              "endDate": "2026-09-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50831_3600_36C78623D50195_3600"
-            }
-          ],
-          "avgValue": 122374.66476190479,
-          "totalFmt": "$5.139.735,92",
-          "avgValueFmt": "$122.375"
+          "avgValue": 151589.11853658536,
+          "totalFmt": "$6.215.153,86",
+          "avgValueFmt": "$151.589"
         },
         {
           "name": "LEUMAS RESIDENTIAL LLC",
-          "totalValue": 5096918.64,
+          "totalValue": 5628956.1899999995,
           "contractCount": 11,
           "contracts": [
             {
@@ -549,9 +494,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA481925F0014_9700_FA481924D0006_9700"
             }
           ],
-          "avgValue": 463356.24,
-          "totalFmt": "$5.096.918,64",
-          "avgValueFmt": "$463.356"
+          "avgValue": 511723.29,
+          "totalFmt": "$5.628.956,19",
+          "avgValueFmt": "$511.723"
         },
         {
           "name": "NATIVE CONTRACTORS, INC.",
@@ -607,6 +552,61 @@
           "avgValue": 267520.5333333333,
           "totalFmt": "$4.815.369,60",
           "avgValueFmt": "$267.521"
+        },
+        {
+          "name": "YELLOWSTONE ENTERPRISES LLC",
+          "totalValue": 4561882.970000001,
+          "contractCount": 41,
+          "contracts": [
+            {
+              "description": "TALLAHASSEE NC GMS - ADD FUNDS TO OPTION YEAR 3 CLINS",
+              "amount": 33720.0,
+              "amountFmt": "$33.720,00",
+              "startDate": "2026-11-30",
+              "endDate": "2027-04-08",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627N0088_3600_36C78623D50195_3600"
+            },
+            {
+              "description": "EXERCISE OPTION YEAR 4 - GROUNDS MAINTENANCE SERVICES CONTRACT - SARASOTA NATIONAL CEMETERY",
+              "amount": 563246.18,
+              "amountFmt": "$563.246,18",
+              "startDate": "2026-09-27",
+              "endDate": "2027-09-26",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50881_3600_36C78622D50245_3600"
+            },
+            {
+              "description": "ADD ADDITIONAL QUANTITY TO CLIN 3007 UNDER CONTRACT NO.: 36C78622D50245 FOR GROUNDS MAINTENANCE AT SARASOTA NATIONAL CEM",
+              "amount": 24250.0,
+              "amountFmt": "$24.250,00",
+              "startDate": "2026-09-21",
+              "endDate": "2026-09-26",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50977_3600_36C78622D50245_3600"
+            },
+            {
+              "description": "TALLAHASSEE NC GMS ADD FUNDS TO CLINS 30015 & 30016.",
+              "amount": 1328.0,
+              "amountFmt": "$1.328,00",
+              "startDate": "2026-08-24",
+              "endDate": "2026-09-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50834_3600_36C78623D50195_3600"
+            },
+            {
+              "description": "TALLAHASSEE NC GMS ADD FUNDS TO CLINS 30015 AND 30035",
+              "amount": 8628.0,
+              "amountFmt": "$8.628,00",
+              "startDate": "2026-08-12",
+              "endDate": "2026-09-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50831_3600_36C78623D50195_3600"
+            }
+          ],
+          "avgValue": 111265.43829268294,
+          "totalFmt": "$4.561.882,97",
+          "avgValueFmt": "$111.265"
         },
         {
           "name": "PRIDE INDUSTRIES",
@@ -702,8 +702,8 @@
         },
         {
           "name": "S. C. JONES SERVICES, INC.",
-          "totalValue": 3822133.67,
-          "contractCount": 29,
+          "totalValue": 4099533.67,
+          "contractCount": 32,
           "contracts": [
             {
               "description": "PKA-GROUNDS MAINTENANCE-MULTIPLE BUILDINGS-6 CES",
@@ -715,6 +715,33 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0150_9700_FA481425D0001_9700"
             },
             {
+              "description": "PKA-VEGETATION REMOVAL N PERIMETER-6 CES",
+              "amount": 110000.0,
+              "amountFmt": "$110.000,00",
+              "startDate": "2026-09-09",
+              "endDate": "2026-10-08",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0120_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA-GROUNDS MAINTENANCE-DEAD TREE REMOVAL-6 CES",
+              "amount": 72900.0,
+              "amountFmt": "$72.900,00",
+              "startDate": "2026-09-03",
+              "endDate": "2026-11-03",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0117_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA-GROUNDS MAINTENANCE-BASE WIDE TREE TRIMMING AND PRUNING-6 CES",
+              "amount": 94500.0,
+              "amountFmt": "$94.500,00",
+              "startDate": "2026-09-02",
+              "endDate": "2027-03-01",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0119_9700_FA481425D0001_9700"
+            },
+            {
               "description": "PKA-GROUNDS MAINTENANCE JOGGING TRACK-6 CES",
               "amount": 12750.0,
               "amountFmt": "$12.750,00",
@@ -722,46 +749,19 @@
               "endDate": "2026-08-24",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0104_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA - VEG REMOVAL GOLF COURSE DITCH CLEAN UP - 6 CES",
-              "amount": 13700.0,
-              "amountFmt": "$13.700,00",
-              "startDate": "2026-05-14",
-              "endDate": "2026-05-14",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0061_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
-              "amount": 36999.83,
-              "amountFmt": "$36.999,83",
-              "startDate": "2026-03-12",
-              "endDate": "2026-09-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0043_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA GROUNDS MAINTENANCE 2024, PROVIDE ALL LABOR, EQUIPMENT, TRANSPORTATION, MATERIAL, AND OTHER ITEMS AND SERVICES NECES",
-              "amount": 118865.0,
-              "amountFmt": "$118.865,00",
-              "startDate": "2026-02-26",
-              "endDate": "2026-12-31",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0035_9700_FA481425D0001_9700"
             }
           ],
-          "avgValue": 131797.71275862068,
-          "totalFmt": "$3.822.133,67",
-          "avgValueFmt": "$131.798"
+          "avgValue": 128110.4271875,
+          "totalFmt": "$4.099.533,67",
+          "avgValueFmt": "$128.110"
         }
       ],
       "totalContracts": 290,
-      "priceMedian": 34812.94,
-      "priceMedianFmt": "$34.812,94",
+      "priceMedian": 35491.0,
+      "priceMedianFmt": "$35.491,00",
       "priceMinFmt": "$50,00",
-      "priceMaxFmt": "$4.979.217,58",
-      "winStrategy": "Para competir: fique abaixo de $34.812,94 (mediana). Alvo: $31.332 (90%)."
+      "priceMaxFmt": "$5.511.255,13",
+      "winStrategy": "Para competir: fique abaixo de $35.491,00 (mediana). Alvo: $31.942 (90%)."
     },
     "construction": {
       "codes": [
@@ -819,6 +819,53 @@
           "avgValueFmt": "$59.950.000"
         },
         {
+          "name": "RED EAGLE 3 JV",
+          "totalValue": 117780470.1,
+          "contractCount": 1,
+          "contracts": [
+            {
+              "description": "N69450-25-R-1079, DESIGN BID BUILD FIRM-FIXED PRICE CONSTRUCTION CONTRACT - P620 ENGINE TEST CELL FACILITY LOCATED AT NA",
+              "amount": 117780470.1,
+              "amountFmt": "$117.780.470,10",
+              "startDate": "2026-08-20",
+              "endDate": "2028-11-09",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026C0017_9700_-NONE-_-NONE-"
+            }
+          ],
+          "avgValue": 117780470.1,
+          "totalFmt": "$117.780.470,10",
+          "avgValueFmt": "$117.780.470"
+        },
+        {
+          "name": "THE HASKELL COMPANY",
+          "totalValue": 85223000.0,
+          "contractCount": 2,
+          "contracts": [
+            {
+              "description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
+              "amount": 40000000.0,
+              "amountFmt": "$40.000.000,00",
+              "startDate": "2026-12-14",
+              "endDate": "2029-03-22",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008"
+            },
+            {
+              "description": "RENOVATE THE EXISTING HANGAR 985 AND BUILDING 986.",
+              "amount": 45223000.0,
+              "amountFmt": "$45.223.000,00",
+              "startDate": "2026-08-12",
+              "endDate": "2029-04-23",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_W912EP26CA022_9700_-NONE-_-NONE-"
+            }
+          ],
+          "avgValue": 42611500.0,
+          "totalFmt": "$85.223.000,00",
+          "avgValueFmt": "$42.611.500"
+        },
+        {
           "name": "VETERANS DEVELOPMENT CORPORATION, INC.",
           "totalValue": 63117507.88,
           "contractCount": 1,
@@ -855,25 +902,6 @@
           "avgValue": 60000000.0,
           "totalFmt": "$60.000.000,00",
           "avgValueFmt": "$60.000.000"
-        },
-        {
-          "name": "THE HASKELL COMPANY",
-          "totalValue": 40000000.0,
-          "contractCount": 1,
-          "contracts": [
-            {
-              "description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
-              "amount": 40000000.0,
-              "amountFmt": "$40.000.000,00",
-              "startDate": "2026-12-14",
-              "endDate": "2029-03-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008"
-            }
-          ],
-          "avgValue": 40000000.0,
-          "totalFmt": "$40.000.000,00",
-          "avgValueFmt": "$40.000.000"
         },
         {
           "name": "BLUE CORD DESIGN AND CONSTRUCTION, LLC",
@@ -913,77 +941,31 @@
           "avgValueFmt": "$10.998.057"
         },
         {
-          "name": "SIGO VALIANT JV II LLC",
-          "totalValue": 29004573.0,
+          "name": "RWH CAPITAL LLC",
+          "totalValue": 29800777.0,
           "contractCount": 1,
           "contracts": [
             {
-              "description": "THE GENERAL CONTRACTOR SHALL PROVIDE ALL LABOR, MATERIALS, EQUIPMENT, QUALIFIED SUPERVISION, AND OTHER ITEMS TO COMPLETE",
-              "amount": 29004573.0,
-              "amountFmt": "$29.004.573,00",
-              "startDate": "2026-07-20",
-              "endDate": "2029-02-09",
+              "description": "CONTRACTOR TO PROVIDE ALL TOOLS, EQUIPMENT, MATERIALS, LABOR, SUPERVISION, PERSONNEL, AND DO ALL THINGS NECESSARY THAT W",
+              "amount": 29800777.0,
+              "amountFmt": "$29.800.777,00",
+              "startDate": "2026-12-17",
+              "endDate": "2029-06-25",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77626C0052_3600_-NONE-_-NONE-"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0025_3600_-NONE-_-NONE-"
             }
           ],
-          "avgValue": 29004573.0,
-          "totalFmt": "$29.004.573,00",
-          "avgValueFmt": "$29.004.573"
-        },
-        {
-          "name": "POINTER CONSTRUCTION GROUP LLC",
-          "totalValue": 26686364.0,
-          "contractCount": 4,
-          "contracts": [
-            {
-              "description": "VISN 8 CONSTRUCTION IDIQ MATOC - MAINLAND RFO EO 14398",
-              "amount": 1000.0,
-              "amountFmt": "$1.000,00",
-              "startDate": "2026-10-28",
-              "endDate": "2027-03-31",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77627N0032_3600_36C77627D0024_3600"
-            },
-            {
-              "description": "CREATE REDUNDANCY CHILLER PLAN AT BUILDING 44.",
-              "amount": 17278188.0,
-              "amountFmt": "$17.278.188,00",
-              "startDate": "2026-10-28",
-              "endDate": "2029-10-27",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C24827C0007_3600_-NONE-_-NONE-"
-            },
-            {
-              "description": "PROJECT 54-CSI-139 NRM BB CONSTRUCTION RENOVATE IR CATH LAB",
-              "amount": 4771788.0,
-              "amountFmt": "$4.771.788,00",
-              "startDate": "2026-08-11",
-              "endDate": "2027-10-10",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C24826C0047_3600_-NONE-_-NONE-"
-            },
-            {
-              "description": "FY26: NRM (PROJ: 548-22-100) BB REMOVE AND REPLACE PUBLIC ADDRESS SYSTEM",
-              "amount": 4635388.0,
-              "amountFmt": "$4.635.388,00",
-              "startDate": "2026-06-09",
-              "endDate": "2027-07-23",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C24826C0031_3600_-NONE-_-NONE-"
-            }
-          ],
-          "avgValue": 6671591.0,
-          "totalFmt": "$26.686.364,00",
-          "avgValueFmt": "$6.671.591"
+          "avgValue": 29800777.0,
+          "totalFmt": "$29.800.777,00",
+          "avgValueFmt": "$29.800.777"
         }
       ],
-      "totalContracts": 292,
-      "priceMedian": 266272.28,
-      "priceMedianFmt": "$266.272,28",
+      "totalContracts": 293,
+      "priceMedian": 246250.0,
+      "priceMedianFmt": "$246.250,00",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $266.272,28 (mediana). Alvo: $239.645 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $246.250,00 (mediana). Alvo: $221.625 (90%)."
     }
   },
   "naicsIndex": {
