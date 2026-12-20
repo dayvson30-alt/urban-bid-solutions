@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-19T16:05:43.201195+00:00",
+  "lastUpdated": "2026-12-20T16:22:56.933371+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-20 a 2026-12-19",
+  "period": "2021-12-21 a 2026-12-20",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -555,9 +555,18 @@
         },
         {
           "name": "YELLOWSTONE ENTERPRISES LLC",
-          "totalValue": 4561882.970000001,
-          "contractCount": 41,
+          "totalValue": 4720479.570000001,
+          "contractCount": 42,
           "contracts": [
+            {
+              "description": "TASK ORDER TO FOR SERVICES CLINS UNDER CONTRACT NO.: 36C78622D50245 FOR GROUNDS MAINTENANCE AT SARASOTA NATIONAL CEMETER",
+              "amount": 158596.6,
+              "amountFmt": "$158.596,60",
+              "startDate": "2026-12-21",
+              "endDate": "2027-09-26",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627N0168_3600_36C78622D50245_3600"
+            },
             {
               "description": "TALLAHASSEE NC GMS - ADD FUNDS TO OPTION YEAR 3 CLINS",
               "amount": 33720.0,
@@ -593,20 +602,11 @@
               "endDate": "2026-09-30",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50834_3600_36C78623D50195_3600"
-            },
-            {
-              "description": "TALLAHASSEE NC GMS ADD FUNDS TO CLINS 30015 AND 30035",
-              "amount": 8628.0,
-              "amountFmt": "$8.628,00",
-              "startDate": "2026-08-12",
-              "endDate": "2026-09-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50831_3600_36C78623D50195_3600"
             }
           ],
-          "avgValue": 111265.43829268294,
-          "totalFmt": "$4.561.882,97",
-          "avgValueFmt": "$111.265"
+          "avgValue": 112392.37071428575,
+          "totalFmt": "$4.720.479,57",
+          "avgValueFmt": "$112.392"
         },
         {
           "name": "PRIDE INDUSTRIES",
@@ -961,11 +961,11 @@
         }
       ],
       "totalContracts": 293,
-      "priceMedian": 246250.0,
-      "priceMedianFmt": "$246.250,00",
+      "priceMedian": 240235.92,
+      "priceMedianFmt": "$240.235,92",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $246.250,00 (mediana). Alvo: $221.625 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $240.235,92 (mediana). Alvo: $216.212 (90%)."
     }
   },
   "naicsIndex": {
