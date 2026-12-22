@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T20:28:39.152332+00:00",
+  "lastUpdated": "2026-12-22T18:22:49.172649+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-22 a 2026-12-21",
+  "period": "2021-12-23 a 2026-12-22",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -904,6 +904,52 @@
           "avgValueFmt": "$60.000.000"
         },
         {
+          "name": "APC CONSTRUCTION LLC",
+          "totalValue": 43327678.2,
+          "contractCount": 4,
+          "contracts": [
+            {
+              "description": "DBEH 21-1553 RENOVATE HANGAR AF ON CAPE CANAVERAL SPACE FORCE STATION, FLORIDA.",
+              "amount": 22569341.2,
+              "amountFmt": "$22.569.341,20",
+              "startDate": "2026-10-01",
+              "endDate": "2028-03-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0370_9700_FA252121D0006_9700"
+            },
+            {
+              "description": "DBEH 17-1581 HANGAR N RENOVATION",
+              "amount": 4798086.0,
+              "amountFmt": "$4.798.086,00",
+              "startDate": "2026-10-01",
+              "endDate": "2027-06-28",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0373_9700_FA252121D0006_9700"
+            },
+            {
+              "description": "REPAIR TRANSFORMERS, CAPE CANAVERAL SPACE FORCE STATION",
+              "amount": 6048521.0,
+              "amountFmt": "$6.048.521,00",
+              "startDate": "2026-09-16",
+              "endDate": "2027-09-16",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0336_9700_FA252121D0006_9700"
+            },
+            {
+              "description": "DESIGN BUILD CONSTRUCTION FOR RECAPITALIZE WATERFRONT STRUCTURES AND PIERS AT US COAST GUARD STATION BASE CORTEZ, FL",
+              "amount": 9911730.0,
+              "amountFmt": "$9.911.730,00",
+              "startDate": "2026-07-13",
+              "endDate": "2028-06-20",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_70Z04726FPCNI0011_7008_70Z04724DPCNI0012_7008"
+            }
+          ],
+          "avgValue": 10831919.55,
+          "totalFmt": "$43.327.678,20",
+          "avgValueFmt": "$10.831.920"
+        },
+        {
           "name": "BLUE CORD DESIGN AND CONSTRUCTION, LLC",
           "totalValue": 32994170.0,
           "contractCount": 3,
@@ -939,33 +985,14 @@
           "avgValue": 10998056.666666666,
           "totalFmt": "$32.994.170,00",
           "avgValueFmt": "$10.998.057"
-        },
-        {
-          "name": "RWH CAPITAL LLC",
-          "totalValue": 29800777.0,
-          "contractCount": 1,
-          "contracts": [
-            {
-              "description": "CONTRACTOR TO PROVIDE ALL TOOLS, EQUIPMENT, MATERIALS, LABOR, SUPERVISION, PERSONNEL, AND DO ALL THINGS NECESSARY THAT W",
-              "amount": 29800777.0,
-              "amountFmt": "$29.800.777,00",
-              "startDate": "2026-12-17",
-              "endDate": "2029-06-25",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0025_3600_-NONE-_-NONE-"
-            }
-          ],
-          "avgValue": 29800777.0,
-          "totalFmt": "$29.800.777,00",
-          "avgValueFmt": "$29.800.777"
         }
       ],
-      "totalContracts": 295,
-      "priceMedian": 252828.0,
-      "priceMedianFmt": "$252.828,00",
+      "totalContracts": 296,
+      "priceMedian": 254784.01,
+      "priceMedianFmt": "$254.784,01",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $252.828,00 (mediana). Alvo: $227.545 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $254.784,01 (mediana). Alvo: $229.306 (90%)."
     }
   },
   "naicsIndex": {
