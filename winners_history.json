@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-23T18:16:15.937972+00:00",
+  "lastUpdated": "2026-12-24T17:57:40.670212+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-24 a 2026-12-23",
+  "period": "2021-12-25 a 2026-12-24",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -15,7 +15,7 @@
       "topVendors": [
         {
           "name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
-          "totalValue": 42346024.75,
+          "totalValue": 42535661.89,
           "contractCount": 44,
           "contracts": [
             {
@@ -47,8 +47,8 @@
             },
             {
               "description": "INCREMENTALLY FUND SERVICES THROUGH 30 SEPTEMBER 2026 FOR ORLANDO/TAMPA CUSTODIAL SERVICES",
-              "amount": 809670.53,
-              "amountFmt": "$809.670,53",
+              "amount": 999307.67,
+              "amountFmt": "$999.307,67",
               "startDate": "2026-08-12",
               "endDate": "2027-04-30",
               "agency": "",
@@ -64,9 +64,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0434_9700_N6945026D0017_9700"
             }
           ],
-          "avgValue": 962409.6534090909,
-          "totalFmt": "$42.346.024,75",
-          "avgValueFmt": "$962.410"
+          "avgValue": 966719.5884090909,
+          "totalFmt": "$42.535.661,89",
+          "avgValueFmt": "$966.720"
         },
         {
           "name": "HAMHED LLC",
@@ -905,8 +905,8 @@
         },
         {
           "name": "APC CONSTRUCTION LLC",
-          "totalValue": 43327678.2,
-          "contractCount": 4,
+          "totalValue": 33415948.2,
+          "contractCount": 3,
           "contracts": [
             {
               "description": "DBEH 21-1553 RENOVATE HANGAR AF ON CAPE CANAVERAL SPACE FORCE STATION, FLORIDA.",
@@ -934,65 +934,38 @@
               "endDate": "2027-09-16",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0336_9700_FA252121D0006_9700"
-            },
-            {
-              "description": "DESIGN BUILD CONSTRUCTION FOR RECAPITALIZE WATERFRONT STRUCTURES AND PIERS AT US COAST GUARD STATION BASE CORTEZ, FL",
-              "amount": 9911730.0,
-              "amountFmt": "$9.911.730,00",
-              "startDate": "2026-07-13",
-              "endDate": "2028-06-20",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_70Z04726FPCNI0011_7008_70Z04724DPCNI0012_7008"
             }
           ],
-          "avgValue": 10831919.55,
-          "totalFmt": "$43.327.678,20",
-          "avgValueFmt": "$10.831.920"
+          "avgValue": 11138649.4,
+          "totalFmt": "$33.415.948,20",
+          "avgValueFmt": "$11.138.649"
         },
         {
-          "name": "BLUE CORD DESIGN AND CONSTRUCTION, LLC",
-          "totalValue": 32994170.0,
-          "contractCount": 3,
+          "name": "RWH CAPITAL LLC",
+          "totalValue": 29800777.0,
+          "contractCount": 1,
           "contracts": [
             {
-              "description": "VISN 8 CONSTRUCTION IDIQ MATOC - MAINLAND RFO EO 14398",
-              "amount": 1000.0,
-              "amountFmt": "$1.000,00",
-              "startDate": "2026-10-28",
-              "endDate": "2027-03-31",
+              "description": "CONTRACTOR TO PROVIDE ALL TOOLS, EQUIPMENT, MATERIALS, LABOR, SUPERVISION, PERSONNEL, AND DO ALL THINGS NECESSARY THAT W",
+              "amount": 29800777.0,
+              "amountFmt": "$29.800.777,00",
+              "startDate": "2026-12-17",
+              "endDate": "2029-06-25",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77627N0015_3600_36C77627D0007_3600"
-            },
-            {
-              "description": "RENOVATE INTERVENTIONAL RADIOLOGY SUITES",
-              "amount": 12974316.0,
-              "amountFmt": "$12.974.316,00",
-              "startDate": "2026-10-15",
-              "endDate": "2028-11-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C24827C0001_3600_-NONE-_-NONE-"
-            },
-            {
-              "description": "CONTRACTOR SHALL PREPARE SITE FOR BUILDING OPERATIONS, INCLUDING DEMOLITION & REMOVAL OF EXISTING STRUCTURES, FURNISH LA",
-              "amount": 20018854.0,
-              "amountFmt": "$20.018.854,00",
-              "startDate": "2026-07-13",
-              "endDate": "2028-02-24",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77626C0071_3600_-NONE-_-NONE-"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0025_3600_-NONE-_-NONE-"
             }
           ],
-          "avgValue": 10998056.666666666,
-          "totalFmt": "$32.994.170,00",
-          "avgValueFmt": "$10.998.057"
+          "avgValue": 29800777.0,
+          "totalFmt": "$29.800.777,00",
+          "avgValueFmt": "$29.800.777"
         }
       ],
-      "totalContracts": 297,
-      "priceMedian": 255594.53,
-      "priceMedianFmt": "$255.594,53",
+      "totalContracts": 298,
+      "priceMedian": 269625.94,
+      "priceMedianFmt": "$269.625,94",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $255.594,53 (mediana). Alvo: $230.035 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $269.625,94 (mediana). Alvo: $242.663 (90%)."
     }
   },
   "naicsIndex": {
