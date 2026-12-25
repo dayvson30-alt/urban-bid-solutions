@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-24T17:57:40.670212+00:00",
+  "lastUpdated": "2026-12-25T17:58:17.686948+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-25 a 2026-12-24",
+  "period": "2021-12-26 a 2026-12-25",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -320,11 +320,11 @@
         }
       ],
       "totalContracts": 293,
-      "priceMedian": 50985.0,
-      "priceMedianFmt": "$50.985,00",
+      "priceMedian": 50440.52,
+      "priceMedianFmt": "$50.440,52",
       "priceMinFmt": "$907,00",
       "priceMaxFmt": "$22.771.169,52",
-      "winStrategy": "Para competir: fique abaixo de $50.985,00 (mediana). Alvo: $45.886 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $50.440,52 (mediana). Alvo: $45.396 (90%)."
     },
     "landscaping": {
       "codes": [
@@ -445,7 +445,7 @@
         },
         {
           "name": "LEUMAS RESIDENTIAL LLC",
-          "totalValue": 5628956.1899999995,
+          "totalValue": 6063466.35,
           "contractCount": 11,
           "contracts": [
             {
@@ -494,9 +494,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA481925F0014_9700_FA481924D0006_9700"
             }
           ],
-          "avgValue": 511723.29,
-          "totalFmt": "$5.628.956,19",
-          "avgValueFmt": "$511.723"
+          "avgValue": 551224.2136363636,
+          "totalFmt": "$6.063.466,35",
+          "avgValueFmt": "$551.224"
         },
         {
           "name": "NATIVE CONTRACTORS, INC.",
@@ -760,7 +760,7 @@
       "priceMedian": 35132.5,
       "priceMedianFmt": "$35.132,50",
       "priceMinFmt": "$50,00",
-      "priceMaxFmt": "$5.511.255,13",
+      "priceMaxFmt": "$5.945.765,29",
       "winStrategy": "Para competir: fique abaixo de $35.132,50 (mediana). Alvo: $31.619 (90%)."
     },
     "construction": {
@@ -961,11 +961,11 @@
         }
       ],
       "totalContracts": 298,
-      "priceMedian": 269625.94,
-      "priceMedianFmt": "$269.625,94",
+      "priceMedian": 274214.505,
+      "priceMedianFmt": "$274.214,51",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $269.625,94 (mediana). Alvo: $242.663 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $274.214,51 (mediana). Alvo: $246.793 (90%)."
     }
   },
   "naicsIndex": {
