@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-25T17:58:17.686948+00:00",
+  "lastUpdated": "2026-12-26T17:00:16.829736+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-26 a 2026-12-25",
+  "period": "2021-12-27 a 2026-12-26",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -15,7 +15,7 @@
       "topVendors": [
         {
           "name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
-          "totalValue": 42535661.89,
+          "totalValue": 42665418.37,
           "contractCount": 44,
           "contracts": [
             {
@@ -64,9 +64,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0434_9700_N6945026D0017_9700"
             }
           ],
-          "avgValue": 966719.5884090909,
-          "totalFmt": "$42.535.661,89",
-          "avgValueFmt": "$966.720"
+          "avgValue": 969668.5993181817,
+          "totalFmt": "$42.665.418,37",
+          "avgValueFmt": "$969.669"
         },
         {
           "name": "HAMHED LLC",
