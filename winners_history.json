@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-27T17:31:39.446520+00:00",
+  "lastUpdated": "2026-12-28T21:43:29.567188+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-28 a 2026-12-27",
+  "period": "2021-12-29 a 2026-12-28",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -610,7 +610,7 @@
         },
         {
           "name": "PRIDE INDUSTRIES",
-          "totalValue": 4336902.76,
+          "totalValue": 4503468.04,
           "contractCount": 5,
           "contracts": [
             {
@@ -624,8 +624,8 @@
             },
             {
               "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MX AT CCSFS,FL AND FLORIDA ANNEXES. P",
-              "amount": 1257412.24,
-              "amountFmt": "$1.257.412,24",
+              "amount": 1423977.52,
+              "amountFmt": "$1.423.977,52",
               "startDate": "2026-05-01",
               "endDate": "2027-04-30",
               "agency": "",
@@ -659,9 +659,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0022_9700_FA252120D0001_9700"
             }
           ],
-          "avgValue": 867380.5519999999,
-          "totalFmt": "$4.336.902,76",
-          "avgValueFmt": "$867.381"
+          "avgValue": 900693.608,
+          "totalFmt": "$4.503.468,04",
+          "avgValueFmt": "$900.694"
         },
         {
           "name": "DEL SUR SERVICES, INC.",
@@ -904,10 +904,38 @@
           "avgValueFmt": "$60.000.000"
         },
         {
-          "name": "APC CONSTRUCTION LLC",
-          "totalValue": 33415948.2,
-          "contractCount": 3,
+          "name": "HENSEL PHELPS CONSTRUCTION CO",
+          "totalValue": 38500000.0,
+          "contractCount": 1,
           "contracts": [
+            {
+              "description": "P034 COMMUNICATIONS CENTER AND INFRASTRUCTURE AT MARINE CORPS SUPPORT FACILITY BLOUNT ISLAND (MCSF-BI)",
+              "amount": 38500000.0,
+              "amountFmt": "$38.500.000,00",
+              "startDate": "2026-09-28",
+              "endDate": "2028-10-31",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0564_9700_N6945025D0026_9700"
+            }
+          ],
+          "avgValue": 38500000.0,
+          "totalFmt": "$38.500.000,00",
+          "avgValueFmt": "$38.500.000"
+        },
+        {
+          "name": "APC CONSTRUCTION LLC",
+          "totalValue": 36657022.2,
+          "contractCount": 4,
+          "contracts": [
+            {
+              "description": "DBEH 18-1560, REPAIR HIGH BAY DOORS, 01708 CCSFS, FL",
+              "amount": 3241074.0,
+              "amountFmt": "$3.241.074,00",
+              "startDate": "2026-10-15",
+              "endDate": "2027-08-23",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0403_9700_FA252121D0006_9700"
+            },
             {
               "description": "DBEH 21-1553 RENOVATE HANGAR AF ON CAPE CANAVERAL SPACE FORCE STATION, FLORIDA.",
               "amount": 22569341.2,
@@ -936,36 +964,17 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0336_9700_FA252121D0006_9700"
             }
           ],
-          "avgValue": 11138649.4,
-          "totalFmt": "$33.415.948,20",
-          "avgValueFmt": "$11.138.649"
-        },
-        {
-          "name": "RWH CAPITAL LLC",
-          "totalValue": 29800777.0,
-          "contractCount": 1,
-          "contracts": [
-            {
-              "description": "CONTRACTOR TO PROVIDE ALL TOOLS, EQUIPMENT, MATERIALS, LABOR, SUPERVISION, PERSONNEL, AND DO ALL THINGS NECESSARY THAT W",
-              "amount": 29800777.0,
-              "amountFmt": "$29.800.777,00",
-              "startDate": "2026-12-17",
-              "endDate": "2029-06-25",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0025_3600_-NONE-_-NONE-"
-            }
-          ],
-          "avgValue": 29800777.0,
-          "totalFmt": "$29.800.777,00",
-          "avgValueFmt": "$29.800.777"
+          "avgValue": 9164255.55,
+          "totalFmt": "$36.657.022,20",
+          "avgValueFmt": "$9.164.256"
         }
       ],
       "totalContracts": 298,
-      "priceMedian": 274214.505,
-      "priceMedianFmt": "$274.214,51",
+      "priceMedian": 304241.0,
+      "priceMedianFmt": "$304.241,00",
       "priceMinFmt": "$1.000,00",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $274.214,51 (mediana). Alvo: $246.793 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $304.241,00 (mediana). Alvo: $273.817 (90%)."
     }
   },
   "naicsIndex": {
