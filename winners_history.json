@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-28T21:43:29.567188+00:00",
+  "lastUpdated": "2026-12-29T19:16:08.927128+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-29 a 2026-12-28",
+  "period": "2021-12-30 a 2026-12-29",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -15,7 +15,7 @@
       "topVendors": [
         {
           "name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
-          "totalValue": 42665418.37,
+          "totalValue": 43217790.57,
           "contractCount": 44,
           "contracts": [
             {
@@ -64,9 +64,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0434_9700_N6945026D0017_9700"
             }
           ],
-          "avgValue": 969668.5993181817,
-          "totalFmt": "$42.665.418,37",
-          "avgValueFmt": "$969.669"
+          "avgValue": 982222.5129545454,
+          "totalFmt": "$43.217.790,57",
+          "avgValueFmt": "$982.223"
         },
         {
           "name": "HAMHED LLC",
@@ -610,7 +610,7 @@
         },
         {
           "name": "PRIDE INDUSTRIES",
-          "totalValue": 4503468.04,
+          "totalValue": 4506487.84,
           "contractCount": 5,
           "contracts": [
             {
@@ -624,8 +624,8 @@
             },
             {
               "description": "NON-PERSONAL SERVICES, INCLUDING PERSONNEL, EQUIPMENT, AND SUPERVISION FOR GROUNDS MX AT CCSFS,FL AND FLORIDA ANNEXES. P",
-              "amount": 1423977.52,
-              "amountFmt": "$1.423.977,52",
+              "amount": 1426997.32,
+              "amountFmt": "$1.426.997,32",
               "startDate": "2026-05-01",
               "endDate": "2027-04-30",
               "agency": "",
@@ -659,9 +659,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0022_9700_FA252120D0001_9700"
             }
           ],
-          "avgValue": 900693.608,
-          "totalFmt": "$4.503.468,04",
-          "avgValueFmt": "$900.694"
+          "avgValue": 901297.568,
+          "totalFmt": "$4.506.487,84",
+          "avgValueFmt": "$901.298"
         },
         {
           "name": "DEL SUR SERVICES, INC.",
@@ -838,6 +838,25 @@
           "avgValueFmt": "$117.780.470"
         },
         {
+          "name": "BL HARBERT INTERNATIONAL LLC",
+          "totalValue": 103989508.65,
+          "contractCount": 1,
+          "contracts": [
+            {
+              "description": "KC-46A ADAL HANGARS 1, 4, 5 - MACDILL AFB, FL",
+              "amount": 103989508.65,
+              "amountFmt": "$103.989.508,65",
+              "startDate": "2026-09-28",
+              "endDate": "2026-09-28",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_W9127826FA344_9700_W9127824D0075_9700"
+            }
+          ],
+          "avgValue": 103989508.65,
+          "totalFmt": "$103.989.508,65",
+          "avgValueFmt": "$103.989.509"
+        },
+        {
           "name": "THE HASKELL COMPANY",
           "totalValue": 85223000.0,
           "contractCount": 2,
@@ -921,60 +940,14 @@
           "avgValue": 38500000.0,
           "totalFmt": "$38.500.000,00",
           "avgValueFmt": "$38.500.000"
-        },
-        {
-          "name": "APC CONSTRUCTION LLC",
-          "totalValue": 36657022.2,
-          "contractCount": 4,
-          "contracts": [
-            {
-              "description": "DBEH 18-1560, REPAIR HIGH BAY DOORS, 01708 CCSFS, FL",
-              "amount": 3241074.0,
-              "amountFmt": "$3.241.074,00",
-              "startDate": "2026-10-15",
-              "endDate": "2027-08-23",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0403_9700_FA252121D0006_9700"
-            },
-            {
-              "description": "DBEH 21-1553 RENOVATE HANGAR AF ON CAPE CANAVERAL SPACE FORCE STATION, FLORIDA.",
-              "amount": 22569341.2,
-              "amountFmt": "$22.569.341,20",
-              "startDate": "2026-10-01",
-              "endDate": "2028-03-30",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0370_9700_FA252121D0006_9700"
-            },
-            {
-              "description": "DBEH 17-1581 HANGAR N RENOVATION",
-              "amount": 4798086.0,
-              "amountFmt": "$4.798.086,00",
-              "startDate": "2026-10-01",
-              "endDate": "2027-06-28",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0373_9700_FA252121D0006_9700"
-            },
-            {
-              "description": "REPAIR TRANSFORMERS, CAPE CANAVERAL SPACE FORCE STATION",
-              "amount": 6048521.0,
-              "amountFmt": "$6.048.521,00",
-              "startDate": "2026-09-16",
-              "endDate": "2027-09-16",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA252126F0336_9700_FA252121D0006_9700"
-            }
-          ],
-          "avgValue": 9164255.55,
-          "totalFmt": "$36.657.022,20",
-          "avgValueFmt": "$9.164.256"
         }
       ],
-      "totalContracts": 298,
-      "priceMedian": 304241.0,
-      "priceMedianFmt": "$304.241,00",
-      "priceMinFmt": "$1.000,00",
+      "totalContracts": 299,
+      "priceMedian": 279800.0,
+      "priceMedianFmt": "$279.800,00",
+      "priceMinFmt": "$717,32",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $304.241,00 (mediana). Alvo: $273.817 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $279.800,00 (mediana). Alvo: $251.820 (90%)."
     }
   },
   "naicsIndex": {
