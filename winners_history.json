@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-29T19:16:08.927128+00:00",
+  "lastUpdated": "2026-12-30T18:46:19.642935+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-30 a 2026-12-29",
+  "period": "2021-12-31 a 2026-12-30",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -390,7 +390,7 @@
         },
         {
           "name": "ALLSERV INC",
-          "totalValue": 6215153.86,
+          "totalValue": 8071370.02,
           "contractCount": 41,
           "contracts": [
             {
@@ -439,9 +439,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N0426_3600_36C78621D0071_3600"
             }
           ],
-          "avgValue": 151589.11853658536,
-          "totalFmt": "$6.215.153,86",
-          "avgValueFmt": "$151.589"
+          "avgValue": 196862.68341463414,
+          "totalFmt": "$8.071.370,02",
+          "avgValueFmt": "$196.863"
         },
         {
           "name": "LEUMAS RESIDENTIAL LLC",
@@ -500,7 +500,7 @@
         },
         {
           "name": "NATIVE CONTRACTORS, INC.",
-          "totalValue": 4815369.6,
+          "totalValue": 5273840.6,
           "contractCount": 18,
           "contracts": [
             {
@@ -514,10 +514,10 @@
             },
             {
               "description": "CAPE CANAVERAL NATIONAL CEMETERY GROUND MAINTENANCE SERVICES 3 MONTHS CONTRACT",
-              "amount": 355050.0,
-              "amountFmt": "$355.050,00",
+              "amount": 813521.0,
+              "amountFmt": "$813.521,00",
               "startDate": "2026-10-01",
-              "endDate": "2026-12-31",
+              "endDate": "2027-03-31",
               "agency": "",
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78627P0001_3600_-NONE-_-NONE-"
             },
@@ -549,9 +549,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N50889_3600_36C78624D50491_3600"
             }
           ],
-          "avgValue": 267520.5333333333,
-          "totalFmt": "$4.815.369,60",
-          "avgValueFmt": "$267.521"
+          "avgValue": 292991.14444444445,
+          "totalFmt": "$5.273.840,60",
+          "avgValueFmt": "$292.991"
         },
         {
           "name": "YELLOWSTONE ENTERPRISES LLC",
@@ -665,13 +665,13 @@
         },
         {
           "name": "DEL SUR SERVICES, INC.",
-          "totalValue": 4253691.2,
+          "totalValue": 4273691.2,
           "contractCount": 3,
           "contracts": [
             {
               "description": "HARB GROUNDS MAINTENANCE",
-              "amount": 1432996.0,
-              "amountFmt": "$1.432.996,00",
+              "amount": 1452996.0,
+              "amountFmt": "$1.452.996,00",
               "startDate": "2026-05-26",
               "endDate": "2027-05-25",
               "agency": "",
@@ -696,9 +696,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA664824F0008_9700_FA664822D0001_9700"
             }
           ],
-          "avgValue": 1417897.0666666667,
-          "totalFmt": "$4.253.691,20",
-          "avgValueFmt": "$1.417.897"
+          "avgValue": 1424563.7333333334,
+          "totalFmt": "$4.273.691,20",
+          "avgValueFmt": "$1.424.564"
         },
         {
           "name": "S. C. JONES SERVICES, INC.",
@@ -885,6 +885,25 @@
           "avgValueFmt": "$42.611.500"
         },
         {
+          "name": "EMR + WHITE JV, LLC",
+          "totalValue": 75788189.0,
+          "contractCount": 1,
+          "contracts": [
+            {
+              "description": "UNACCOMPANIED ENLISTED PERSONNEL HOUSING (UEPH) FACILITIES AT CAMP SIMONS, EGLIN AFB, FLORIDA.",
+              "amount": 75788189.0,
+              "amountFmt": "$75.788.189,00",
+              "startDate": "2026-09-30",
+              "endDate": "2029-10-04",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_W9127826CA020_9700_-NONE-_-NONE-"
+            }
+          ],
+          "avgValue": 75788189.0,
+          "totalFmt": "$75.788.189,00",
+          "avgValueFmt": "$75.788.189"
+        },
+        {
           "name": "VETERANS DEVELOPMENT CORPORATION, INC.",
           "totalValue": 63117507.88,
           "contractCount": 1,
@@ -921,33 +940,14 @@
           "avgValue": 60000000.0,
           "totalFmt": "$60.000.000,00",
           "avgValueFmt": "$60.000.000"
-        },
-        {
-          "name": "HENSEL PHELPS CONSTRUCTION CO",
-          "totalValue": 38500000.0,
-          "contractCount": 1,
-          "contracts": [
-            {
-              "description": "P034 COMMUNICATIONS CENTER AND INFRASTRUCTURE AT MARINE CORPS SUPPORT FACILITY BLOUNT ISLAND (MCSF-BI)",
-              "amount": 38500000.0,
-              "amountFmt": "$38.500.000,00",
-              "startDate": "2026-09-28",
-              "endDate": "2028-10-31",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0564_9700_N6945025D0026_9700"
-            }
-          ],
-          "avgValue": 38500000.0,
-          "totalFmt": "$38.500.000,00",
-          "avgValueFmt": "$38.500.000"
         }
       ],
       "totalContracts": 299,
-      "priceMedian": 279800.0,
-      "priceMedianFmt": "$279.800,00",
+      "priceMedian": 301621.8,
+      "priceMedianFmt": "$301.621,80",
       "priceMinFmt": "$717,32",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $279.800,00 (mediana). Alvo: $251.820 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $301.621,80 (mediana). Alvo: $271.460 (90%)."
     }
   },
   "naicsIndex": {
