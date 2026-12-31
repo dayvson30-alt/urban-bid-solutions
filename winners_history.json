@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-30T18:46:19.642935+00:00",
+  "lastUpdated": "2026-12-31T19:07:20.193421+00:00",
   "source": "USASpending.gov",
   "state": "FL",
-  "period": "2021-12-31 a 2026-12-30",
+  "period": "2022-01-01 a 2026-12-31",
   "byNaicsGroup": {
     "cleaning": {
       "codes": [
@@ -15,8 +15,8 @@
       "topVendors": [
         {
           "name": "GLOBAL CONNECTIONS TO EMPLOYMENT, INC.",
-          "totalValue": 43217790.57,
-          "contractCount": 44,
+          "totalValue": 53415744.429999985,
+          "contractCount": 49,
           "contracts": [
             {
               "description": "ARMED FORCES RETIREMENT HOME-GULFPORT (AFRH-G) CUSTODIAL SERVICES",
@@ -28,45 +28,45 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_140D0427C0155_1406_-NONE-_-NONE-"
             },
             {
-              "description": "PKA-CUSTODIAL SERVICES-MARCENT",
-              "amount": 49508.02,
-              "amountFmt": "$49.508,02",
-              "startDate": "2026-09-24",
+              "description": "PKA-CUSTODIAL SERVICES-USSOCOM",
+              "amount": 547845.79,
+              "amountFmt": "$547.845,79",
+              "startDate": "2026-10-01",
+              "endDate": "2027-09-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481427F0007_9700_FA481420D0003_9700"
+            },
+            {
+              "description": "PKA-DCC CUSTODIAL-6 CES",
+              "amount": 48858.51,
+              "amountFmt": "$48.858,51",
+              "startDate": "2026-10-01",
               "endDate": "2027-07-31",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0131_9700_FA481420D0003_9700"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481427F0006_9700_FA481420D0003_9700"
             },
             {
-              "description": "PKA-CUSTODIAL SERVICES-SOCCENT",
-              "amount": 100995.73,
-              "amountFmt": "$100.995,73",
-              "startDate": "2026-09-24",
+              "description": "PKA-CUSTODIAL SERVICES-6 ARW",
+              "amount": 3098732.69,
+              "amountFmt": "$3.098.732,69",
+              "startDate": "2026-10-01",
               "endDate": "2027-07-31",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0125_9700_FA481420D0003_9700"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481427F0003_9700_FA481420D0003_9700"
             },
             {
-              "description": "INCREMENTALLY FUND SERVICES THROUGH 30 SEPTEMBER 2026 FOR ORLANDO/TAMPA CUSTODIAL SERVICES",
-              "amount": 999307.67,
-              "amountFmt": "$999.307,67",
-              "startDate": "2026-08-12",
-              "endDate": "2027-04-30",
+              "description": "PKA-CUSTODIAL SERVICES-USCENTCOM",
+              "amount": 572078.83,
+              "amountFmt": "$572.078,83",
+              "startDate": "2026-10-01",
+              "endDate": "2027-07-31",
               "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0456_9700_N6945025D0034_9700"
-            },
-            {
-              "description": "THE WORK WILL INCLUDE ALL LABOR, MANAGEMENT, SUPERVISION, TOOLS, MATERIAL, AND EQUIPMENT REQUIRED TO PERFORM CUSTODIAL S",
-              "amount": 9000.0,
-              "amountFmt": "$9.000,00",
-              "startDate": "2026-07-31",
-              "endDate": "2027-01-01",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_N6945026F0434_9700_N6945026D0017_9700"
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481427F0002_9700_FA481420D0003_9700"
             }
           ],
-          "avgValue": 982222.5129545454,
-          "totalFmt": "$43.217.790,57",
-          "avgValueFmt": "$982.223"
+          "avgValue": 1090117.2332653059,
+          "totalFmt": "$53.415.744,43",
+          "avgValueFmt": "$1.090.117"
         },
         {
           "name": "HAMHED LLC",
@@ -98,8 +98,8 @@
         },
         {
           "name": "BREVARD ACHIEVEMENT CENTER, INC.",
-          "totalValue": 13322462.449999997,
-          "contractCount": 15,
+          "totalValue": 12842462.259999998,
+          "contractCount": 14,
           "contracts": [
             {
               "description": "CUSTODIAL SERVICES FOR OPTION YEAR 4 FOR THE PERIOD OF 01 SEPTEMBER 2026 - 31 AUGUST 2027",
@@ -147,14 +147,14 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_FA252125F0238_9700_FA252122D0005_9700"
             }
           ],
-          "avgValue": 888164.1633333332,
-          "totalFmt": "$13.322.462,45",
-          "avgValueFmt": "$888.164"
+          "avgValue": 917318.7328571427,
+          "totalFmt": "$12.842.462,26",
+          "avgValueFmt": "$917.319"
         },
         {
           "name": "CHALLENGE ENTERPRISES OF NORTH FLORIDA, INC.",
-          "totalValue": 8624472.729999999,
-          "contractCount": 7,
+          "totalValue": 8620495.469999999,
+          "contractCount": 6,
           "contracts": [
             {
               "description": "THE PURPOSE OF THIS TASK ORDER IS TO PERFORM CUSTODIAL AND LANDSCAPING WORK AT BOTH JACKSONVILLE FB. MOLD REMEDIATION IN",
@@ -202,9 +202,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_47PE0724F0140_4740_47PE0722D0002_4740"
             }
           ],
-          "avgValue": 1232067.5328571426,
-          "totalFmt": "$8.624.472,73",
-          "avgValueFmt": "$1.232.068"
+          "avgValue": 1436749.2449999999,
+          "totalFmt": "$8.620.495,47",
+          "avgValueFmt": "$1.436.749"
         },
         {
           "name": "THE VICTOR GROUP, INC.",
@@ -320,11 +320,11 @@
         }
       ],
       "totalContracts": 293,
-      "priceMedian": 50440.52,
-      "priceMedianFmt": "$50.440,52",
+      "priceMedian": 52200.39,
+      "priceMedianFmt": "$52.200,39",
       "priceMinFmt": "$907,00",
       "priceMaxFmt": "$22.771.169,52",
-      "winStrategy": "Para competir: fique abaixo de $50.440,52 (mediana). Alvo: $45.396 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $52.200,39 (mediana). Alvo: $46.980 (90%)."
     },
     "landscaping": {
       "codes": [
@@ -390,8 +390,8 @@
         },
         {
           "name": "ALLSERV INC",
-          "totalValue": 8071370.02,
-          "contractCount": 41,
+          "totalValue": 8058491.02,
+          "contractCount": 40,
           "contracts": [
             {
               "description": "SED-928 - FUND CLIN | GROUNDS MAINTENANCE SERVICES | JACKSONVILLE NATIONAL CEMETERY",
@@ -439,9 +439,9 @@
               "link": "https://www.usaspending.gov/award/CONT_AWD_36C78626N0426_3600_36C78621D0071_3600"
             }
           ],
-          "avgValue": 196862.68341463414,
-          "totalFmt": "$8.071.370,02",
-          "avgValueFmt": "$196.863"
+          "avgValue": 201462.2755,
+          "totalFmt": "$8.058.491,02",
+          "avgValueFmt": "$201.462"
         },
         {
           "name": "LEUMAS RESIDENTIAL LLC",
@@ -497,6 +497,61 @@
           "avgValue": 551224.2136363636,
           "totalFmt": "$6.063.466,35",
           "avgValueFmt": "$551.224"
+        },
+        {
+          "name": "S. C. JONES SERVICES, INC.",
+          "totalValue": 5346097.870000001,
+          "contractCount": 34,
+          "contracts": [
+            {
+              "description": "PKA-GROUNDS MAINTENANCE-6 ARW",
+              "amount": 1221486.0,
+              "amountFmt": "$1.221.486,00",
+              "startDate": "2026-10-01",
+              "endDate": "2027-09-30",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481427F0001_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA-GROUNDS IMPROVEMENTS BLDGS 299 AND 411-6 CES",
+              "amount": 25078.2,
+              "amountFmt": "$25.078,20",
+              "startDate": "2026-09-21",
+              "endDate": "2026-12-15",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0153_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA-GROUNDS MAINTENANCE-MULTIPLE BUILDINGS-6 CES",
+              "amount": 174160.25,
+              "amountFmt": "$174.160,25",
+              "startDate": "2026-09-17",
+              "endDate": "2027-03-16",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0150_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA-VEGETATION REMOVAL N PERIMETER-6 CES",
+              "amount": 110000.0,
+              "amountFmt": "$110.000,00",
+              "startDate": "2026-09-09",
+              "endDate": "2026-10-08",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0120_9700_FA481425D0001_9700"
+            },
+            {
+              "description": "PKA-GROUNDS MAINTENANCE-DEAD TREE REMOVAL-6 CES",
+              "amount": 72900.0,
+              "amountFmt": "$72.900,00",
+              "startDate": "2026-09-03",
+              "endDate": "2026-11-03",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0117_9700_FA481425D0001_9700"
+            }
+          ],
+          "avgValue": 157238.17264705885,
+          "totalFmt": "$5.346.097,87",
+          "avgValueFmt": "$157.238"
         },
         {
           "name": "NATIVE CONTRACTORS, INC.",
@@ -699,69 +754,14 @@
           "avgValue": 1424563.7333333334,
           "totalFmt": "$4.273.691,20",
           "avgValueFmt": "$1.424.564"
-        },
-        {
-          "name": "S. C. JONES SERVICES, INC.",
-          "totalValue": 4124611.8699999996,
-          "contractCount": 33,
-          "contracts": [
-            {
-              "description": "PKA-GROUNDS IMPROVEMENTS BLDGS 299 AND 411-6 CES",
-              "amount": 25078.2,
-              "amountFmt": "$25.078,20",
-              "startDate": "2026-09-21",
-              "endDate": "2026-12-15",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0153_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA-GROUNDS MAINTENANCE-MULTIPLE BUILDINGS-6 CES",
-              "amount": 174160.25,
-              "amountFmt": "$174.160,25",
-              "startDate": "2026-09-17",
-              "endDate": "2027-03-16",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0150_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA-VEGETATION REMOVAL N PERIMETER-6 CES",
-              "amount": 110000.0,
-              "amountFmt": "$110.000,00",
-              "startDate": "2026-09-09",
-              "endDate": "2026-10-08",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0120_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA-GROUNDS MAINTENANCE-DEAD TREE REMOVAL-6 CES",
-              "amount": 72900.0,
-              "amountFmt": "$72.900,00",
-              "startDate": "2026-09-03",
-              "endDate": "2026-11-03",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0117_9700_FA481425D0001_9700"
-            },
-            {
-              "description": "PKA-GROUNDS MAINTENANCE-BASE WIDE TREE TRIMMING AND PRUNING-6 CES",
-              "amount": 94500.0,
-              "amountFmt": "$94.500,00",
-              "startDate": "2026-09-02",
-              "endDate": "2027-03-01",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0119_9700_FA481425D0001_9700"
-            }
-          ],
-          "avgValue": 124988.23848484848,
-          "totalFmt": "$4.124.611,87",
-          "avgValueFmt": "$124.988"
         }
       ],
       "totalContracts": 290,
-      "priceMedian": 35132.5,
-      "priceMedianFmt": "$35.132,50",
+      "priceMedian": 35491.0,
+      "priceMedianFmt": "$35.491,00",
       "priceMinFmt": "$50,00",
       "priceMaxFmt": "$5.945.765,29",
-      "winStrategy": "Para competir: fique abaixo de $35.132,50 (mediana). Alvo: $31.619 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $35.491,00 (mediana). Alvo: $31.942 (90%)."
     },
     "construction": {
       "codes": [
@@ -857,34 +857,6 @@
           "avgValueFmt": "$103.989.509"
         },
         {
-          "name": "THE HASKELL COMPANY",
-          "totalValue": 85223000.0,
-          "contractCount": 2,
-          "contracts": [
-            {
-              "description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
-              "amount": 40000000.0,
-              "amountFmt": "$40.000.000,00",
-              "startDate": "2026-12-14",
-              "endDate": "2029-03-22",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008"
-            },
-            {
-              "description": "RENOVATE THE EXISTING HANGAR 985 AND BUILDING 986.",
-              "amount": 45223000.0,
-              "amountFmt": "$45.223.000,00",
-              "startDate": "2026-08-12",
-              "endDate": "2029-04-23",
-              "agency": "",
-              "link": "https://www.usaspending.gov/award/CONT_AWD_W912EP26CA022_9700_-NONE-_-NONE-"
-            }
-          ],
-          "avgValue": 42611500.0,
-          "totalFmt": "$85.223.000,00",
-          "avgValueFmt": "$42.611.500"
-        },
-        {
           "name": "EMR + WHITE JV, LLC",
           "totalValue": 75788189.0,
           "contractCount": 1,
@@ -940,14 +912,33 @@
           "avgValue": 60000000.0,
           "totalFmt": "$60.000.000,00",
           "avgValueFmt": "$60.000.000"
+        },
+        {
+          "name": "THE HASKELL COMPANY",
+          "totalValue": 40000000.0,
+          "contractCount": 1,
+          "contracts": [
+            {
+              "description": "ACCELERATED DESIGN-BUILD TO BUDGET FOR RELOCATE HITRON H-13 TO H-1820 CECIL AIRFIELD FIELD, JACKSONVILLE, FL",
+              "amount": 40000000.0,
+              "amountFmt": "$40.000.000,00",
+              "startDate": "2026-12-14",
+              "endDate": "2029-03-22",
+              "agency": "",
+              "link": "https://www.usaspending.gov/award/CONT_AWD_70ZS0727FPCNI0004_7008_70Z04723DPCNI0002_7008"
+            }
+          ],
+          "avgValue": 40000000.0,
+          "totalFmt": "$40.000.000,00",
+          "avgValueFmt": "$40.000.000"
         }
       ],
       "totalContracts": 299,
-      "priceMedian": 301621.8,
-      "priceMedianFmt": "$301.621,80",
+      "priceMedian": 297500.0,
+      "priceMedianFmt": "$297.500,00",
       "priceMinFmt": "$717,32",
       "priceMaxFmt": "$144.000.000,00",
-      "winStrategy": "Para competir: fique abaixo de $301.621,80 (mediana). Alvo: $271.460 (90%)."
+      "winStrategy": "Para competir: fique abaixo de $297.500,00 (mediana). Alvo: $267.750 (90%)."
     }
   },
   "naicsIndex": {
